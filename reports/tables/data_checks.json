@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "rows": 3840312,
+    "distinct_card_months": 3840312,
+    "cards": 104307,
+    "customers": 103558,
+    "first_month": -96,
+    "last_month": -1,
+    "split_missing_but_drawn": 0
+  },
+  "ledger": {
+    "negative drawing amount": 4,
+    "kept": 3839773,
+    "card not opened yet": 535
+  },
+  "panel_rows": 3839773
+}

@@ -1,0 +1,12 @@
+# The competition rules do not allow redistribution, so no card level data is committed.
+data/
+spark-warehouse/
+metastore_db/
+derby.log
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store
+.env

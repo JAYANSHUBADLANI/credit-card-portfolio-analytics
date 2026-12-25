@@ -1,0 +1,34 @@
+paths:
+  raw: data/raw/credit_card_balance.csv
+  silver: data/silver/card_month
+  gold: data/gold
+  tables: reports/tables
+  figures: reports/figures
+
+# Months are counted back from each customer's later loan application, so -1 is the newest.
+# Months -1 and -2 are incomplete (many cards have not reported yet), so -3 is the newest
+# month used for anything.
+windows:
+  oldest_month: -96
+  snapshot_month: -3
+  transition_first_month: -14
+  transition_last_month: -6
+
+model:
+  outcome_months: 3
+  train_months: [-33, -30, -27, -24, -21, -18, -15, -12]
+  test_month: -6
+  train_share: 70        # customers, percent, assigned by hash
+  target_depth: 0.20
+  bootstrap: 500
+  seed: 7
+
+# Not in the data. Every value below is an assumption and is varied in the sizing.
+economics:
+  interchange_rate:      {low: 0.005, base: 0.010, high: 0.015}
+  annual_funding_rate:   {low: 0.12,  base: 0.08,  high: 0.05}
+  loss_given_90dpd:      {low: 1.00,  base: 0.80,  high: 0.60}
+  # A customer nudged into using a card is probably worth less than one who came back
+  # unprompted. This is the share of the observed value that is credited to the campaign.
+  value_haircut:         {low: 0.25,  base: 0.50,  high: 1.00}
+  incremental_response:  {low: 0.01,  base: 0.02,  high: 0.05}

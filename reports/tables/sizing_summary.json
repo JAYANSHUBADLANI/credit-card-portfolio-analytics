@@ -1,0 +1,72 @@
+{
+  "matched_share_of_lapsed": 0.9992,
+  "components": {
+    "activate": {
+      "charges": 70279.47259439707,
+      "charges_alt": 49908.268319123024,
+      "drawn_pos": 136196.66300243605,
+      "balance_months": 1766956.474695493,
+      "balance_90dpd": 0.6580450669914738
+    },
+    "reactivate": {
+      "charges": 44991.76508307692,
+      "charges_alt": 33589.06144615384,
+      "drawn_pos": 88361.49651230768,
+      "balance_months": 1059253.5169246155,
+      "balance_90dpd": 0.7757307692307692
+    },
+    "retain": {
+      "charges": 29059.328184693382,
+      "charges_alt": 20759.83182530569,
+      "drawn_pos": 96523.42449971732,
+      "balance_months": 753733.4311392086,
+      "balance_90dpd": -70.00360406547469
+    }
+  },
+  "plays": {
+    "activate": {
+      "events": 2463,
+      "mean_value": 59861.20295706455,
+      "low": 57547.78655034104,
+      "high": 62068.849601242386,
+      "median_value": 47047.377,
+      "share_at_or_below_zero": 0.022736500203004467,
+      "state_after_12m": {
+        "revolver": 0.4685,
+        "paying_down": 0.1551,
+        "dormant": 0.1454,
+        "closed": 0.1226,
+        "transactor": 0.1068,
+        "no_record": 0.0016
+      },
+      "loss_rate_that_removes_all_value": 0.40654128327706107
+    },
+    "reactivate": {
+      "events": 3250,
+      "mean_value": 38813.069350753845,
+      "low": 37194.95661286615,
+      "high": 40463.465605951154,
+      "median_value": 29090.641875,
+      "share_at_or_below_zero": 0.1236923076923077,
+      "state_after_12m": {
+        "revolver": 0.36,
+        "dormant": 0.2271,
+        "closed": 0.164,
+        "paying_down": 0.1489,
+        "transactor": 0.0988,
+        "no_record": 0.0012
+      },
+      "loss_rate_that_removes_all_value": 0.43970992003567544
+    },
+    "retain": {
+      "lapsed_cards": 3974,
+      "retained_cards": 12896,
+      "mean_value": 25055.675772014878,
+      "low": 23621.278290715953,
+      "high": 26636.858800264432,
+      "raw_mean_lapsed": 45036.469513701566,
+      "raw_mean_retained": 82619.47343394463,
+      "loss_rate_that_removes_all_value": 0.39801349160236876
+    }
+  }
+}

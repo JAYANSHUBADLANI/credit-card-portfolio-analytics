@@ -1,0 +1,19 @@
+{
+  "chosen": "gbt",
+  "train_rows": 71319,
+  "train_customers": 22756,
+  "train_lapse_rate": 0.2556,
+  "test_rows": 9220,
+  "test_lapse_rate": 0.1937,
+  "test_rows_dropped_incomplete_outcome": 16,
+  "test_lapse_by_state": {
+    "revolver": 0.1828,
+    "transactor": 0.2455
+  },
+  "auc_excluding_cards_that_close": {
+    "rule": 0.7264,
+    "logistic": 0.7508,
+    "gbt": 0.7838
+  },
+  "chosen_lapse_rate_top20": 0.4669
+}

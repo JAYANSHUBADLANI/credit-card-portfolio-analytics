@@ -1,0 +1,10 @@
+scenario,play,pool_cards,value_per_card_12m,break_even_cost_per_contact,break_even_budget
+low,activate,20298,32919,82.2976,1.67048e+06
+low,reactivate,11582,23437.6,58.5939,678634
+low,retain,5890,13775.1,34.4378,202839
+base,activate,20298,59861.2,598.612,1.21506e+07
+base,reactivate,11582,38813.1,388.131,4.49533e+06
+base,retain,5890,25055.7,250.557,1.47578e+06
+high,activate,20298,64959.7,3247.99,6.59276e+07
+high,reactivate,11582,41903.2,2095.16,2.42661e+07
+high,retain,5890,27408.6,1370.43,8.07184e+06

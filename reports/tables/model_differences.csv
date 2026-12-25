@@ -1,0 +1,7 @@
+comparison,metric,difference,low,high
+logistic minus rule,auc,0.0260526,0.0170921,0.0341767
+logistic minus rule,capture,0.012318,-0.00449044,0.0293114
+gbt minus rule,auc,0.0630178,0.0527823,0.0723298
+gbt minus rule,capture,0.0475924,0.0294871,0.0677535
+gbt minus logistic,auc,0.0369652,0.029764,0.044658
+gbt minus logistic,capture,0.0352744,0.0189465,0.0554811
